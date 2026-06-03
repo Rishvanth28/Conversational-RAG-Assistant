@@ -22,7 +22,7 @@ A Retrieval-Augmented Generation (RAG) application built using **LangChain, Chro
 ## Installation
 
 ```bash
-git clone https://github.com/yourusername/German-Car-RAG.git
+git clone https://github.com/Rishvanth28/Conversational-RAG-Assistant.git
 
 cd German-Car-RAG
 
