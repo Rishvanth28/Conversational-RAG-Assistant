@@ -1,0 +1,13 @@
+streamlit
+langchain
+langgraph
+langchain-community
+langchain-groq
+langchain-huggingface
+chromadb
+sentence-transformers
+pypdf
+yt-dlp
+pydub
+faster-whisper
+python-dotenv
